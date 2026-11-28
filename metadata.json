@@ -1,0 +1,6 @@
+{
+  "name": "SapaCRM — CRM & Follow-Up WhatsApp Otomatis",
+  "description": "Kelola data prospek CRM, jadwal follow-up otomatis, template pesan WhatsApp personal, dan riwayat pengiriman dalam satu ruang kerja.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
